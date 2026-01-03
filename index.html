@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+    <link rel="stylesheet" href="style.css">    
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-left">
+            <div class="menu-icon">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <div class="logo">
+                <div class="logo-icon">▶</div>
+                <span>YouTube</span>
+            </div>
+        </div>
+        
+        <div class="header-center">
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Pesquisar">
+                <button class="search-button">🔍</button>
+            </div>
+            <div class="voice-search">🎤</div>
+        </div>
+        
+        <div class="header-right">
+            <div class="header-icon">📹</div>
+            <div class="header-icon">🔔</div>
+            <div class="user-avatar">U</div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-item active">
+                <div class="sidebar-icon">🏠</div>
+                <span>Início</span>
+            </div>
+            <div class="sidebar-item">
+                <div class="sidebar-icon">🎬</div>
+                <span>Shorts</span>
+            </div>
+            <div class="sidebar-item">
+                <div class="sidebar-icon">📺</div>
+                <span>Inscrições</span>
+            </div>
+            
+            <div class="sidebar-divider"></div>
+            
+            <div class="sidebar-item">
+                <div class="sidebar-icon">📚</div>
+                <span>Biblioteca</span>
+            </div>
+            <div class="sidebar-item">
+                <div class="sidebar-icon">⏱️</div>
+                <span>Histórico</span>
+            </div>
+            <div class="sidebar-item">
+                <div class="sidebar-icon">▶️</div>
+                <span>Seus vídeos</span>
+            </div>
+            <div class="sidebar-item">
+                <div class="sidebar-icon">⏰</div>
+                <span>Assistir mais tarde</span>
+            </div>
+            <div class="sidebar-item">
+                <div class="sidebar-icon">👍</div>
+                <span>Vídeos marcados com "Gostei"</span>
+            </div>
+        </aside>
+
+        <!-- Content Area -->
+        <main class="content">
+            <!-- Category Chips -->
+            <div class="category-chips">
+                <div class="chip active">Tudo</div>
+                <div class="chip">Música</div>
+                <div class="chip">Programação</div>
+                <div class="chip">Jogos</div>
+                <div class="chip">Notícias</div>
+                <div class="chip">Ao vivo</div>
+                <div class="chip">Design</div>
+                <div class="chip">Tecnologia</div>
+                <div class="chip">Culinária</div>
+                <div class="chip">Esportes</div>
+            </div>
+
+            <!-- Videos Grid -->
+            <div class="videos-grid">
+                <!-- Video Card 1 -->
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="thumbnail-placeholder">🎥</div>
+                        <div class="video-duration">12:34</div>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar">C1</div>
+                        <div class="video-details">
+                            <div class="video-title">Aprendendo CSS Flexbox do Zero - Tutorial Completo</div>
+                            <div class="video-meta">
+                                <div class="channel-name">Canal de Programação</div>
+                                <div>150 mil visualizações • há 2 dias</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 2 -->
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="thumbnail-placeholder">🎮</div>
+                        <div class="video-duration">25:18</div>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar">C2</div>
+                        <div class="video-details">
+                            <div class="video-title">Os Melhores Jogos de 2024 - TOP 10</div>
+                            <div class="video-meta">
+                                <div class="channel-name">GamePlay Brasil</div>
+                                <div>320 mil visualizações • há 5 dias</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 3 -->
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="thumbnail-placeholder">🎵</div>
+                        <div class="video-duration">3:45</div>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar">C3</div>
+                        <div class="video-details">
+                            <div class="video-title">Nova Música 2024 - Clipe Oficial</div>
+                            <div class="video-meta">
+                                <div class="channel-name">Música Brasil</div>
+                                <div>2,5 mi de visualizações • há 1 semana</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 4 -->
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="thumbnail-placeholder">💻</div>
+                        <div class="video-duration">18:22</div>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar">C4</div>
+                        <div class="video-details">
+                            <div class="video-title">Como Criar um Site Responsivo - HTML e CSS</div>
+                            <div class="video-meta">
+                                <div class="channel-name">Dev Web</div>
+                                <div>89 mil visualizações • há 3 dias</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 5 -->
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="thumbnail-placeholder">🎨</div>
+                        <div class="video-duration">15:09</div>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar">C5</div>
+                        <div class="video-details">
+                            <div class="video-title">Design Moderno com Figma - Do Zero ao Profissional</div>
+                            <div class="video-meta">
+                                <div class="channel-name">Design Academy</div>
+                                <div>200 mil visualizações • há 1 dia</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 6 -->
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="thumbnail-placeholder">⚽</div>
+                        <div class="video-duration">45:00</div>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar">C6</div>
+                        <div class="video-details">
+                            <div class="video-title">Melhores Momentos - Jogo de Hoje</div>
+                            <div class="video-meta">
+                                <div class="channel-name">Esportes TV</div>
+                                <div>1,2 mi de visualizações • há 2 horas</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 7 -->
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="thumbnail-placeholder">🍳</div>
+                        <div class="video-duration">8:55</div>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar">C7</div>
+                        <div class="video-details">
+                            <div class="video-title">Receita Fácil e Rápida para o Dia a Dia</div>
+                            <div class="video-meta">
+                                <div class="channel-name">Cozinha da Maria</div>
+                                <div>450 mil visualizações • há 4 dias</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 8 -->
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="thumbnail-placeholder">📱</div>
+                        <div class="video-duration">20:13</div>
+                    </div>
+                    <div class="video-info">
+                        <div class="channel-avatar">C8</div>
+                        <div class="video-details">
+                            <div class="video-title">Review Completo do Novo Smartphone 2024</div>
+                            <div class="video-meta">
+                                <div class="channel-name">Tech Review BR</div>
+                                <div>670 mil visualizações • há 6 dias</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
